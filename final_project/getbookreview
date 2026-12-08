@@ -1,0 +1,11 @@
+cURL: curl -i http://localhost:5000/review/1
+HTTP/1.1 300 Multiple Choices
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 35
+ETag: W/"23-1uMW7zRwoyB/2DZh2UIPi6xgBcs"
+Date: Tue, 08 Dec 2026 17:29:26 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"Yet to be implemented"}
